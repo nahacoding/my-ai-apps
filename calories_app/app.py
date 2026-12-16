@@ -15,7 +15,7 @@ st.write("오렌지3 인공지능 모델을 활용하여 오늘 당신의 활동
 
 # 2. 모델 파일 불러오기
 try:
-    with open('Calories_model.pkcls', 'rb') as f:
+    with open('calories_app/Calories_model.pkcls', 'rb') as f:
         model = pickle.load(f)
 except FileNotFoundError:
     st.error("모델 파일('Calories_model.pkcls')을 찾을 수 없습니다.")
