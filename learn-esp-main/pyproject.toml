@@ -1,0 +1,17 @@
+[project]
+name = "esp32"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "bleak>=3.1.0",
+    "fastapi>=0.168.3",
+    "uvicorn>=0.58.0",
+    "websockets>=17.4",
+]
+
+[dependency-groups]
+dev = [
+    "esptool>=5.7.0",
+    "micropython-esp32-stubs>=1.29.0.post1",
+    "mpremote>=1.29.0",
+]
